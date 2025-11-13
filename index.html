@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 타이머</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>타이머</h1>
+
+        <div class="timer-display">
+            <div class="time" id="display">00:00:00</div>
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <label for="hours">시</label>
+                <input type="number" id="hours" min="0" max="23" value="0">
+            </div>
+            <div class="input-group">
+                <label for="minutes">분</label>
+                <input type="number" id="minutes" min="0" max="59" value="0">
+            </div>
+            <div class="input-group">
+                <label for="seconds">초</label>
+                <input type="number" id="seconds" min="0" max="59" value="0">
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">시작</button>
+            <button id="pauseBtn" class="btn btn-pause" disabled>일시정지</button>
+            <button id="resetBtn" class="btn btn-reset">초기화</button>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress-fill"></div>
+        </div>
+    </div>
+
+    <script src="timer.js"></script>
+</body>
+</html>
